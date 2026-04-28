@@ -1,0 +1,14 @@
+{
+  "name": "appointmentai",
+  "private": true,
+  "scripts": {
+    "typecheck": "pnpm --filter appointmentai-backend typecheck",
+    "lint": "pnpm --filter appointmentai-backend lint",
+    "test": "pnpm --filter appointmentai-backend test",
+    "demo:verify": "pnpm --filter appointmentai-backend demo:verify",
+    "demo:seed": "pnpm --filter appointmentai-backend demo:seed",
+    "webhook:test": "pnpm --filter appointmentai-backend webhook:test",
+    "tenant:create": "pnpm --filter appointmentai-backend tenant:create"
+  },
+  "packageManager": "pnpm@9.0.0"
+}
